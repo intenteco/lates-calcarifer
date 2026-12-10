@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/lates-calcarifer> a eco:FishSpecimen ;
+    dct:title "Barramundi" ;
+    dwc:scientificName "Lates calcarifer" ;
+    dwc:vernacularName "Barramundi" ;
+    dwc:order "Perciformes" ;
+    dwc:family "Latidae" ;
+    eco:bodyPlan "fish" ;
+    eco:bodyLengthM "0.9"^^xsd:decimal ;
+    eco:adultMassKg "8.0"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:buoyancySpecificGravity "1.0"^^xsd:decimal ;
+    eco:safeDistanceM "6.0"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/lates-calcarifer#socket_ground_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/lates-calcarifer#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/lates-calcarifer#socket_jaw_or_gill> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/lates-calcarifer#socket_inspect> .
